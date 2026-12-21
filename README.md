@@ -1,4 +1,5 @@
-﻿# SCT Releases
+# SCT Releases
 
 This public repository only hosts signed SCT update packages.
-Source code stays in the private repository.
+
+SCT is open source. The source code is at https://github.com/GuguguBear/SCT
